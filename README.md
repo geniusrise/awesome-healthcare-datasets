@@ -366,6 +366,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 8. [OpenCell on AWS](https://registry.opendata.aws/czb-opencell/).
 9.  [Powerlifting Percentiles](https://github.com/AwesomeZaidi/powerlifting-percentiles) - Squat, bench, deadlift and total percentiles for 182,030 raw powerlifters (2023-2025) by sex, weight class and bodyweight, derived from OpenPowerlifting. CC0, CSV and JSON.
 10. [KeepOkey Fall Alert Index](https://doi.org/10.5281/zenodo.24417882) - Published claims about US fall-alert devices and services, including alert handling, pricing and contract terms, with source quotations and capture dates.
+11. [CRLN Human vs AI Clinical Research Benchmark](https://huggingface.co/datasets/CRLN/crln-human-vs-ai-clinical-research-benchmark) - Aggregate results comparing learners and frontier AI models on the same clinical trial site decisions (Good Clinical Practice, ICH E6(R3)), scored on a four-level rubric. Aggregates only, no learner-level data. CC BY 4.0, DOI 10.5281/zenodo.24174733.
 
 ## License
 
