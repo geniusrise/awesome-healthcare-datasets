@@ -349,6 +349,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [Synthea](https://synthetichealth.github.io/synthea/) - A synthetic patient generator that models the medical history of US patients.
 3. [MedGAN](https://github.com/usc-Melady/MedGAN) - Generating Multi-label Discrete Patient Records using Generative Adversarial Networks.
 4. [CorGAN](https://arxiv.org/abs/1903.02629) - Correlation-Capturing Convolutional Generative Adversarial Networks for Generating Synthetic Healthcare Time-Series Data.
+5. [Code Sentinel Data](https://huggingface.co/codesentineldata) - Synthetic clinical datasets built from published disease models rather than generative models trained on patient records. 59 free samples on Hugging Face, each with a sourced passport, many with a Zenodo DOI; paired observed vs. ground-truth tables browsable in the [Ground Truth Explorer](https://huggingface.co/spaces/codesentineldata/ground-truth-explorer) Space.
 
 ## Miscellaneous
 
