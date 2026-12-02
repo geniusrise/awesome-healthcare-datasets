@@ -239,6 +239,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 10. [ZINC](https://zinc.docking.org/) - Compounds for virtual screening.
 11. [State of Peptides 2026](https://peptahub.com/state-of-peptides-2026) - Reference dataset of 156 peptide and peptide-adjacent compounds with regulatory status, category, route, half-life, molecular weight, CAS number, and PubChem/DrugBank/Wikidata cross-references (CSV/JSON, CC BY 4.0).
 12. [vialaudit peptide lab-result datasets](https://vialaudit.com/data) - Index of 1,828 Kovera Labs certificates (client, product, lot, purity, content as % of label) and 2,087 pooled public peptide lab results by compound, plus FDA warning letters citing retatrutide and Janoshik public GLP-1 reports (CSV, CC BY 4.0).
+13. [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - Open-source MCP server querying ClinicalTrials.gov v2 biotech and clinical study records, sponsors, interventions, and outcomes.
 
 ### Disease and Gene Information
 
@@ -288,6 +289,8 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 8. [Youth Risk Behavior Surveillance System (YRBSS)](https://www.cdc.gov/healthyyouth/data/yrbs/index.htm) - Monitors health-risk behaviors among youth.
 9. [Verified Supplement Evidence Dataset](https://github.com/erinheit451/verified-supplement-evidence) - Evidence-graded dietary-supplement data: dosing, bioavailability by form, drug-nutrient interactions, NHANES deficiency prevalence, FDA FAERS adverse-event signals, and cost-per-effective-dose. Every clinical claim carries a PubMed PMID. CC BY 4.0 (DOI 10.57967/hf/9356).
 10. [Fiber Database](https://github.com/acalise/fiber-database) - Dietary fiber for ~200 common foods per typical serving and per 100 g, with total fiber split into soluble and insoluble, derived from USDA FoodData Central. CSV and JSON plus a no-auth JSON API, CC BY 4.0.
+11. [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) - Open-source MCP server querying openFDA drug and medical device recall enforcement reports with a live Streamable HTTP endpoint.
+12. [hospital-ratings-cms-star-ratings-mcp](https://www.mcpstamp.com/free-servers/hospital-ratings-cms-star-ratings-mcp/) - Free hosted MCP server querying CMS Hospital Compare star ratings and quality metrics.
 
 ### Health Systems and Policy
 1.  [All of Us Research Program](https://www.researchallofus.org/)
