@@ -86,7 +86,6 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 1.  [OpenPrescribing](https://openprescribing.net/) - Prescribing data from GPs in England.
 2. [FDA Adverse Event Reporting System](https://www.fda.gov/drugs/surveillance/questions-and-answers-fdas-adverse-event-reporting-system-faers). Captures adverse drug reactions.
 3. [Magistra GLP-1 Safety & Efficacy Database](https://magistra.health/en/data) - Real-world side-effect evidence for GLP-1 weight-loss drugs (semaglutide, tirzepatide), aggregated daily from PubMed, FDA FAERS, ClinicalTrials.gov, and community reports; publishes pooled clinical rates and community reporting frequencies with the sample size and distinct-source count behind every estimate. Free no-auth [JSON API](https://magistra.health/api/data?q=overview); free for research/journalism with attribution, no redistribution.
-- [Level Outpatient Healthcare Revenue Cycle & Practice Benchmarks](https://github.com/levelcfo/smb-financial-benchmarks) - Open CSV/JSON benchmarks covering outpatient Days in Net A/R, POS copay collection rates, claim denial rates, physician FTE productivity, and ERA 835 reconciliation ([Interactive Guide](https://levelcfo.com/benchmarks/healthcare/)).
 
 ## Imaging Data
 
@@ -302,6 +301,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 12. [Loa U.S. Healthcare Price Transparency Dataset](https://www.loacare.com/methodology) - Searchable, source-labeled U.S. hospital prices and CMS provider records covering 207,453 provider profiles, 4,702 hospital profiles, and 116,655 current hospital price rows. Includes a downloadable [964-row aggregate procedure-city benchmark CSV](https://www.loacare.com/datasets/loa-us-healthcare-price-benchmarks.csv) and public no-auth [JSON API](https://www.loacare.com/api/v1/openapi.json); use is governed by Loa's terms and no open-data redistribution license is advertised.
 13. [Quebec Emergency Room Weekly Occupancy](https://sante.handled.tools/en/hebdo) - Quebec's health ministry only publishes the current hour of ER data, so this keeps every hour since August 10 2026 and averages it by week for all 120 emergency departments (occupancy, people waiting, length of stay). CSV download, CC BY 4.0.
 14. [Wayfinder Atlas](https://www.thewayfinder.health/atlas) - Legal status of psilocybin, MDMA, ketamine/esketamine and ayahuasca therapy in 60 jurisdictions (194 jurisdiction-substance rows), each with primary-source links and a last-verified date. Re-verified monthly with a public changelog. CSV and JSON, CC BY 4.0 (DOI 10.5281/zenodo.21269664).
+15. [Level Outpatient Healthcare Revenue Cycle & Practice Benchmarks](https://github.com/levelcfo/smb-financial-benchmarks) - CSV/JSON benchmarks covering outpatient Days in Net A/R, POS copay collection rates, claim denial rates, physician FTE productivity, and ERA 835 reconciliation ([Interactive Guide](https://levelcfo.com/benchmarks/healthcare/)). *Non-commercial evaluation only; requires a license for commercial use.*
 
 ## Biomedical Literature
 
