@@ -73,6 +73,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [i2b2/n2c2 NLP Research Data Sets](https://www.i2b2.org/NLP/DataSets/) - Several datasets of deidentified clinical notes with annotations for various NLP tasks (e.g., de-identification, relation extraction). *Requires data use agreement.*
 3. [mtsamples](https://www.mtsamples.com/) - A large collection of transcribed medical sample reports.
 4.  [THYME corpus](https://github.com/thராஜ்/temporal_hindi) - clinical notes with temporal annotations. Contains colon cancer, brain tumor and epilepsy corpus.
+5.  [CDSCO SEC Clinical-Trial Decisions (India)](https://github.com/Blackbird2Raven/cdsco-sec-objections) - regulatory decision text: ~1,100 CDSCO Subject Expert Committee clinical-trial decisions (2025), labelled by outcome and objection type, each linked to its public source minute.
 
 ### Waveform Data
 
