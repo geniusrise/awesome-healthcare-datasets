@@ -349,6 +349,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [Synthea](https://synthetichealth.github.io/synthea/) - A synthetic patient generator that models the medical history of US patients.
 3. [MedGAN](https://github.com/usc-Melady/MedGAN) - Generating Multi-label Discrete Patient Records using Generative Adversarial Networks.
 4. [CorGAN](https://arxiv.org/abs/1903.02629) - Correlation-Capturing Convolutional Generative Adversarial Networks for Generating Synthetic Healthcare Time-Series Data.
+5. [Synthea Synthetic Patient Data Generator API](https://apify.com/johnvc/Synthea-Medical-Record-Generator-API) - Hosted API for the open-source Synthea simulator that returns synthetic FHIR R4 patient bundles and CSV tables (conditions, medications, procedures, observations, encounters) for a chosen US state, age range and gender, seedable for reproducible cohorts. *Free tier available.*
 
 ## Miscellaneous
 
