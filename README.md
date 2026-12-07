@@ -325,6 +325,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [ChemProt](https://biocreative.bioinformatics.udel.edu/tasks/biocreative-vi/track-5/) - Chemical-protein interactions extracted from literature.
 3.  [DDI (Drug-Drug Interaction) Extraction](https://labh-curran.ucd.ie/datasets/index.php) - Drug-drug interaction extraction from biomedical texts.
 4.  [POTS Open Data](https://github.com/abrarhussain-00/pots-open-data) - Cited figures and treatment evidence grades for postural orthostatic tachycardia syndrome (POTS), each traced to its study and sample size, plus a directory of 30 patient and clinician organisations across 10 regions. CSV and JSON, CC BY 4.0.
+5.  [Who labelled AI datasets, as their papers state](https://expertdataforai.com/who-labelled-datasets/) - For 12 medical imaging datasets (chest X-ray, brain MRI, pathology and skin images), what the paper of each states about the people who made its labels: who they were, how many, how the labels were checked, and pay as the paper states it, each row with a link to the paper and the date it was read, and "Not stated" where the paper says nothing. The same table has rows for legal and finance datasets. By Expert Data for AI. CSV and JSON; CC BY 4.0 except quotations.
 
 ## Wearable and Sensor Data
 
