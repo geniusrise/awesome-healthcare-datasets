@@ -86,6 +86,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 1.  [OpenPrescribing](https://openprescribing.net/) - Prescribing data from GPs in England.
 2. [FDA Adverse Event Reporting System](https://www.fda.gov/drugs/surveillance/questions-and-answers-fdas-adverse-event-reporting-system-faers). Captures adverse drug reactions.
 3. [Magistra GLP-1 Safety & Efficacy Database](https://magistra.health/en/data) - Real-world side-effect evidence for GLP-1 weight-loss drugs (semaglutide, tirzepatide), aggregated daily from PubMed, FDA FAERS, ClinicalTrials.gov, and community reports; publishes pooled clinical rates and community reporting frequencies with the sample size and distinct-source count behind every estimate. Free no-auth [JSON API](https://magistra.health/api/data?q=overview); free for research/journalism with attribution, no redistribution.
+4. [US Erectile Dysfunction Medication Cash Prices (EDmedPrices.com)](https://edmedprices.com/data) - Dated US cash prices for sildenafil, tadalafil, daily tadalafil, vardenafil, avanafil, brand Viagra/Cialis, and compounded combinations across 30+ online telehealth clinics and retail cash pharmacies. Free keyless [CSV](https://edmedprices.com/data/ed-cash-prices.csv) and [JSON](https://edmedprices.com/data/ed-cash-prices.json) exports plus [Zenodo DOI](https://zenodo.org/records/24855189) under CC BY 4.0.
 
 ## Imaging Data
 
