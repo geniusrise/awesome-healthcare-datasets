@@ -239,6 +239,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 10. [ZINC](https://zinc.docking.org/) - Compounds for virtual screening.
 11. [State of Peptides 2026](https://peptahub.com/state-of-peptides-2026) - Reference dataset of 156 peptide and peptide-adjacent compounds with regulatory status, category, route, half-life, molecular weight, CAS number, and PubChem/DrugBank/Wikidata cross-references (CSV/JSON, CC BY 4.0).
 12. [vialaudit peptide lab-result datasets](https://vialaudit.com/data) - Index of 1,828 Kovera Labs certificates (client, product, lot, purity, content as % of label) and 2,087 pooled public peptide lab results by compound, plus FDA warning letters citing retatrutide and Janoshik public GLP-1 reports (CSV, CC BY 4.0).
+13. [Precedia](https://precedia.bio) - Free search and CC BY 4.0 dataset of nonclinical toxicology precedent from FDA and EMA reviews for 456 approved products, with verbatim quotes and page numbers (web search; bulk JSON).
 
 ### Disease and Gene Information
 
