@@ -83,6 +83,8 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 5. [PhysioNet](https://physionet.org/) - Contains numerous other waveform databases (ECG, EEG, etc.) beyond MIMIC.
 
 ### Prescription Data
+
+- **[PeptideCompare.co US Prescribed Peptide & NAD+ Cash Prices](https://zenodo.org/records/25139094)** - Open CC BY 4.0 dataset (DOI `10.5281/zenodo.25139094`) of 2,566 verified cash prices across 457 US prescribing telehealth clinics, normalized 30-day pricing, renewal terms, and FDA 503A standing. Also mirrored on [GitHub](https://github.com/founden-bot/us-peptide-prices), [Hugging Face](https://huggingface.co/datasets/peptidecompare/us-peptide-benchmark-2026), and live via [PeptideCompare.co](https://peptidecompare.co/prices).
 1.  [OpenPrescribing](https://openprescribing.net/) - Prescribing data from GPs in England.
 2. [FDA Adverse Event Reporting System](https://www.fda.gov/drugs/surveillance/questions-and-answers-fdas-adverse-event-reporting-system-faers). Captures adverse drug reactions.
 3. [Magistra GLP-1 Safety & Efficacy Database](https://magistra.health/en/data) - Real-world side-effect evidence for GLP-1 weight-loss drugs (semaglutide, tirzepatide), aggregated daily from PubMed, FDA FAERS, ClinicalTrials.gov, and community reports; publishes pooled clinical rates and community reporting frequencies with the sample size and distinct-source count behind every estimate. Free no-auth [JSON API](https://magistra.health/api/data?q=overview); free for research/journalism with attribution, no redistribution.
