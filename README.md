@@ -325,6 +325,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [ChemProt](https://biocreative.bioinformatics.udel.edu/tasks/biocreative-vi/track-5/) - Chemical-protein interactions extracted from literature.
 3.  [DDI (Drug-Drug Interaction) Extraction](https://labh-curran.ucd.ie/datasets/index.php) - Drug-drug interaction extraction from biomedical texts.
 4.  [POTS Open Data](https://github.com/abrarhussain-00/pots-open-data) - Cited figures and treatment evidence grades for postural orthostatic tachycardia syndrome (POTS), each traced to its study and sample size, plus a directory of 30 patient and clinician organisations across 10 regions. CSV and JSON, CC BY 4.0.
+5.  [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) - Open CC-BY-4.0 clinical guidelines and WHO ATC drug-drug interaction KnowledgeModules (7,536 WHO ATC codes, 34,658 RDF triples, quantitative OTC decompositions, and PHPT/NHPT rules with DOI provenance).
 
 ## Wearable and Sensor Data
 
