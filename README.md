@@ -308,6 +308,8 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 16. [US Healthcare Job Postings and Posted Pay (CareJobs.Now)](https://doi.org/10.5281/zenodo.23395728) - Open US healthcare jobs and the hourly pay employers post, by kind of job and state, read from about 270 hospitals' and health systems' own career sites (CSV, CC BY 4.0, updated daily at [carejobs.now/research](https://carejobs.now/research)).
 17. [OOPI - Open Out-of-Pocket Pricing Index](https://www.rxpricetracker.com/data) - Monthly cross-source US cash drug prices across CVS, GoodRx, Costco, Cost Plus Drugs, Amazon Pharmacy, SingleCare. 109 molecules. CC-BY-4.0. Mirrors: [HuggingFace](https://huggingface.co/datasets/pharmax-ai/oopi-pricing-index), [Zenodo DOI 10.5281/zenodo.20969232](https://zenodo.org/record/20969232), [Kaggle](https://www.kaggle.com/datasets/zackkmichael/oopi-us-cash-drug-prices).
 
+18. [U.S. Interstate Health-Profession Licensure Compacts (Compact Index)](https://doi.org/10.5281/zenodo.25232227) - Official-source status, dates and fees for six U.S. licensure compacts (NLC nursing, PSYPACT, Counseling, Social Work, PT, IMLC) across 50 states + DC, 306 state-compact records with verbatim excerpts and source links. JSON, CC BY 4.0, checked Dec 15, 2026; checker at [compactindex.com](https://compactindex.com), Kaggle mirror available.
+
 ## Biomedical Literature
 
 ### Article Databases and Collections
