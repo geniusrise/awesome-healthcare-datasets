@@ -288,6 +288,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 8. [Youth Risk Behavior Surveillance System (YRBSS)](https://www.cdc.gov/healthyyouth/data/yrbs/index.htm) - Monitors health-risk behaviors among youth.
 9. [Verified Supplement Evidence Dataset](https://github.com/erinheit451/verified-supplement-evidence) - Evidence-graded dietary-supplement data: dosing, bioavailability by form, drug-nutrient interactions, NHANES deficiency prevalence, FDA FAERS adverse-event signals, and cost-per-effective-dose. Every clinical claim carries a PubMed PMID. CC BY 4.0 (DOI 10.57967/hf/9356).
 10. [Fiber Database](https://github.com/acalise/fiber-database) - Dietary fiber for ~200 common foods per typical serving and per 100 g, with total fiber split into soluble and insoluble, derived from USDA FoodData Central. CSV and JSON plus a no-auth JSON API, CC BY 4.0.
+11. [FDA MAUDE classification benchmark](https://gridlinegpu.com/benchmarks/fda-maude) - Splits, gold labels and scorer for coding FDA MAUDE medical device adverse event reports into event type, device problem, patient problem and medical specialty. Gold labels from openFDA (public domain, CC0); narratives fetched from openFDA.
 
 ### Health Systems and Policy
 1.  [All of Us Research Program](https://www.researchallofus.org/)
