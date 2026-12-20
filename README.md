@@ -325,6 +325,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 2.  [ChemProt](https://biocreative.bioinformatics.udel.edu/tasks/biocreative-vi/track-5/) - Chemical-protein interactions extracted from literature.
 3.  [DDI (Drug-Drug Interaction) Extraction](https://labh-curran.ucd.ie/datasets/index.php) - Drug-drug interaction extraction from biomedical texts.
 4.  [POTS Open Data](https://github.com/abrarhussain-00/pots-open-data) - Cited figures and treatment evidence grades for postural orthostatic tachycardia syndrome (POTS), each traced to its study and sample size, plus a directory of 30 patient and clinician organisations across 10 regions. CSV and JSON, CC BY 4.0.
+5.  [Caffeine Half-Life & Sleep Cutoff Open Data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) - Source-verified pharmacokinetic caffeine half-life decay matrix (EFSA 2015 2 h/4 h/8 h adult profiles and Knutti et al. 1982 10.5 h late-pregnancy reference), bedtime cutoff schedule across 4 ceilings, and 31-drink caffeine dataset traced to MAFF, MEXT, USDA SR28, CSPI, and manufacturer labels, with a zero-dependency Python 3 CLI and integrity validator. CSV and JSON, CC BY 4.0.
 
 ## Wearable and Sensor Data
 
