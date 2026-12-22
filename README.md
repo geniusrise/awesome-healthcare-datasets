@@ -319,6 +319,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 5.  [Europe PMC](https://europepmc.org/)
 6.  [Microsoft Academic Graph](https://www.microsoft.com/en-us/research/project/microsoft-academic-graph/)
 7.   [Semantic Scholar Open Research Corpus](https://allenai.org/data/s2orc)
+8.  [Firecrawl Alexandria (Life Sciences & Research)](https://alexandria.firecrawl.dev/categories/life-sciences) - Access 41M+ life sciences papers (PubMed, Europe PMC, bioRxiv, medRxiv) and clinical trials data providers alongside live web Search and Scrape through one API, MCP, or CLI.
 
 ### Literature-Based Datasets
 1. [BioASQ](http://bioasq.org/) - Biomedical semantic indexing and question answering challenges.
