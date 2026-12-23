@@ -308,6 +308,8 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 16. [US Healthcare Job Postings and Posted Pay (CareJobs.Now)](https://doi.org/10.5281/zenodo.23395728) - Open US healthcare jobs and the hourly pay employers post, by kind of job and state, read from about 270 hospitals' and health systems' own career sites (CSV, CC BY 4.0, updated daily at [carejobs.now/research](https://carejobs.now/research)).
 17. [OOPI - Open Out-of-Pocket Pricing Index](https://www.rxpricetracker.com/data) - Monthly cross-source US cash drug prices across CVS, GoodRx, Costco, Cost Plus Drugs, Amazon Pharmacy, SingleCare. 109 molecules. CC-BY-4.0. Mirrors: [HuggingFace](https://huggingface.co/datasets/pharmax-ai/oopi-pricing-index), [Zenodo DOI 10.5281/zenodo.20969232](https://zenodo.org/record/20969232), [Kaggle](https://www.kaggle.com/datasets/zackkmichael/oopi-us-cash-drug-prices).
 
+16. [2026 NYC Healthcare Prices & Hospital Negotiated Rates (PatientPrices)](https://github.com/apenugon/nyc-healthcare-prices-2026) - Open CSV and JSON benchmarks of 2026 negotiated rates across all 48 NYC acute-care hospitals and 8 major NYC insurers (12.86M+ rate rows across 138,621 providers from official federal CMS Hospital MRFs & Insurer TiC files), plus clinic-vs-hospital markups, Leapfrog grades, CMS HCAHPS ratings, and ER wait times. CSV & JSON, CC BY 4.0.
+
 ## Biomedical Literature
 
 ### Article Databases and Collections
