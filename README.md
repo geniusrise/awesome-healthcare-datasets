@@ -239,6 +239,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 10. [ZINC](https://zinc.docking.org/) - Compounds for virtual screening.
 11. [State of Peptides 2026](https://peptahub.com/state-of-peptides-2026) - Reference dataset of 156 peptide and peptide-adjacent compounds with regulatory status, category, route, half-life, molecular weight, CAS number, and PubChem/DrugBank/Wikidata cross-references (CSV/JSON, CC BY 4.0).
 12. [vialaudit peptide lab-result datasets](https://vialaudit.com/data) - Index of 1,828 Kovera Labs certificates (client, product, lot, purity, content as % of label) and 2,087 pooled public peptide lab results by compound, plus FDA warning letters citing retatrutide and Janoshik public GLP-1 reports (CSV, CC BY 4.0).
+13. [Open regulatory datasets](https://github.com/legion-factory/open-regulatory-datasets) - Free CSV and JSON snapshots of public drug-regulatory data: FDA Orange Book products with patents, exclusivity and calculated loss-of-exclusivity dates, FDA Paragraph IV certifications, FDA OPDP untitled letters, EDQM Certificates of Suitability (CEP) and EMA medicines with EPAR document counts. The GitHub files are small samples; complete copies are on [Hugging Face](https://huggingface.co/legion-factory). FDA data is public domain; EDQM data requires credit to EDQM / Council of Europe and a disclaimer, EMA data requires crediting EMA.
 
 ### Disease and Gene Information
 
