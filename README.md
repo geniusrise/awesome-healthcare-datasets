@@ -224,6 +224,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 8.  [Medical Dictionary for Regulatory Activities Terminology](https://www.meddra.org/) *Requires a license.*
 9.  [International Classification of Diseases for Oncology](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology)
 10. [OMOPHub](https://omophub.com/) - Hosted API for the OHDSI OMOP standardized vocabularies (SNOMED CT, ICD-10, LOINC, RxNorm and 120+ more), with mappings and hierarchies. *Free tier available.*
+11. [SI ↔ US Clinical Laboratory Unit Conversion Factors](https://github.com/yudyx75401811-alt/si-us-lab-unit-factors) - Open MIT-licensed CSV/JSON dataset of 60 IUPAC/IFCC/WHO clinical chemistry conversion constants (glucose, HbA1c, lipids, FT3/FT4, electrolytes, D-dimer, vitamins, insulin) with companion zero-tracking browser converters at [MedScreenBridge](https://medscreenbridge.com/methodology).
 
 ### Drug and Chemical Information
 
