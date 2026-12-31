@@ -275,6 +275,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 6.  [Humanitarian Data Exchange](https://data.humdata.org/)
 7.   [Institute for Health Metrics and Evaluation](http://www.healthdata.org/) - provides access to many more datasets related to global health.
 8.  [ENCLAI Reported Infectious-Disease Case Counts 2018–2024](https://doi.org/10.5281/zenodo.21855170) - officially reported case counts for 18 diseases in 108 countries, with confirmed and suspected counts in separate columns and the originating authority on every row; deposited at Zenodo (CC BY-NC-SA 4.0).
+9.  [VeriBulletin Home Medical Device Recalls](https://devicerecalls.veribulletin.com/) - Daily cross-national recall dataset for patient-operated home medical devices (CPAPs, insulin pumps, CGMs, AEDs, wheelchairs) combining US FDA openFDA, UK MHRA, Health Canada, and Australia TGA notices with keyless OpenAPI 3.1 JSON/RSS/Atom feeds; public source catalog archived at Zenodo DOI [10.5281/zenodo.25624391](https://doi.org/10.5281/zenodo.25624391).
 
 ### US-Specific Public Health
 
@@ -288,6 +289,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 8. [Youth Risk Behavior Surveillance System (YRBSS)](https://www.cdc.gov/healthyyouth/data/yrbs/index.htm) - Monitors health-risk behaviors among youth.
 9. [Verified Supplement Evidence Dataset](https://github.com/erinheit451/verified-supplement-evidence) - Evidence-graded dietary-supplement data: dosing, bioavailability by form, drug-nutrient interactions, NHANES deficiency prevalence, FDA FAERS adverse-event signals, and cost-per-effective-dose. Every clinical claim carries a PubMed PMID. CC BY 4.0 (DOI 10.57967/hf/9356).
 10. [Fiber Database](https://github.com/acalise/fiber-database) - Dietary fiber for ~200 common foods per typical serving and per 100 g, with total fiber split into soluble and insoluble, derived from USDA FoodData Central. CSV and JSON plus a no-auth JSON API, CC BY 4.0.
+11. [VeriBulletin 503A/503B Compounding Pharmacy Index](https://compounding.veribulletin.com/) - Daily FEI-keyed US regulatory dataset combining openFDA drug enforcement recalls, FDA Data Dashboard OAI/VAI inspections, Form 483s, Warning Letters, FMD-145 referrals, and state board notices with keyless OpenAPI 3.1 JSON/RSS/Atom feeds; source catalog archived at Zenodo DOI [10.5281/zenodo.25624391](https://doi.org/10.5281/zenodo.25624391).
 
 ### Health Systems and Policy
 1.  [All of Us Research Program](https://www.researchallofus.org/)
