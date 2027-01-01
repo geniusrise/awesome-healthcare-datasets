@@ -361,6 +361,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 3. [MedGAN](https://github.com/usc-Melady/MedGAN) - Generating Multi-label Discrete Patient Records using Generative Adversarial Networks.
 4. [CorGAN](https://arxiv.org/abs/1903.02629) - Correlation-Capturing Convolutional Generative Adversarial Networks for Generating Synthetic Healthcare Time-Series Data.
 5. [Lab Report Corpus](https://huggingface.co/datasets/lifefrom/lab-report-corpus) - 4,000 synthetic lab reports from six countries, each as PDF, scan and phone photo, with a computed answer key for every printed result. For testing OCR and LLM extraction of lab values. No patient data, CC BY 4.0.
+6. [Code Sentinel Data](https://huggingface.co/codesentineldata) - Synthetic clinical datasets built from published disease models rather than generative models trained on patient records. 59 free samples on Hugging Face, each with a sourced passport, many with a Zenodo DOI; paired observed vs. ground-truth tables browsable in the [Ground Truth Explorer](https://huggingface.co/spaces/codesentineldata/ground-truth-explorer) Space.
 
 ## Miscellaneous
 
