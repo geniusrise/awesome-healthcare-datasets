@@ -298,6 +298,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 10. [Fiber Database](https://github.com/acalise/fiber-database) - Dietary fiber for ~200 common foods per typical serving and per 100 g, with total fiber split into soluble and insoluble, derived from USDA FoodData Central. CSV and JSON plus a no-auth JSON API, CC BY 4.0.
 11. [NHANES Lab Percentiles](https://github.com/caraulani/nhanes-lab-percentiles) - Survey-weighted percentiles for 479 blood and urine lab analytes from NHANES 2011-2023, by sex and age band, with design-based 95% confidence limits. CSV, CC BY 4.0 (DOI 10.5281/zenodo.24543296).
 12. [FDA MAUDE classification benchmark](https://gridlinegpu.com/benchmarks/fda-maude) - Splits, gold labels and scorer for coding FDA MAUDE medical device adverse event reports into event type, device problem, patient problem and medical specialty. Gold labels from openFDA (public domain, CC0); narratives fetched from openFDA.
+13. [New US Healthcare Provider NPIs by State](https://www.kaggle.com/datasets/buildtm/new-us-healthcare-provider-npis-by-state) - Monthly counts of newly issued National Provider Identifiers by state and entity type (January 2015 to November 2026), yearly counts by primary NUCC taxonomy, and active NPIs by state, aggregated from the CMS NPPES file dated 2026-12-13. No names, addresses or NPI numbers; cells under 11 are dropped. CSV, CC0. Single-NPI lookup: [NPIPulse](https://npipulse.com/).
 
 ### Health Systems and Policy
 1.  [All of Us Research Program](https://www.researchallofus.org/)
