@@ -395,6 +395,7 @@ A curated list of awesome healthcare datasets for machine learning, research, an
 10. [KeepOkey Fall Alert Index](https://doi.org/10.5281/zenodo.24417882) - Published claims about US fall-alert devices and services, including alert handling, pricing and contract terms, with source quotations and capture dates.
 11. [CRLN Human vs AI Clinical Research Benchmark](https://huggingface.co/datasets/CRLN/crln-human-vs-ai-clinical-research-benchmark) - Aggregate results comparing learners and frontier AI models on the same clinical trial site decisions (Good Clinical Practice, ICH E6(R3)), scored on a four-level rubric. Aggregates only, no learner-level data. CC BY 4.0, DOI 10.5281/zenodo.24174733.
 12. [Cureboard](https://cureboard.org/datasets) - Free catalogue of 360+ open health datasets, each with its licence, access route and the papers that used it, plus open problems with fixed splits and a public leaderboard.
+13. [Longevity Ranges](https://github.com/Biokub/longevity-ranges) - Optimal and reference ranges for 156 blood biomarkers and 18 non-blood metrics, with LOINC codes, cited sources and verbatim quotes. CC BY 4.0, JSON, CSV and FHIR.
 
 ## License
 
